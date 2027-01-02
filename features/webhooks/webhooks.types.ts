@@ -135,8 +135,8 @@ function isBlockedWebhookHost(bareHost: string): boolean {
 
   if (bareHost.includes(":")) {
     if (bareHost === "::1" || bareHost === "::") return true;
-    if (/^f[cd][0-9a-f]{2}:/i.test(bareHost)) return true; // fc00::/7
-    if (/^fe[89ab][0-9a-f]:/i.test(bareHost)) return true; // fe80::/10
+    if (/^f[cd][0-9a-f]{2}:/i.test(bareHost)) return true;
+    if (/^fe[89ab][0-9a-f]:/i.test(bareHost)) return true;
 
     const mappedHex = /^::ffff:([0-9a-f]{1,4}):([0-9a-f]{1,4})$/.exec(bareHost);
     if (mappedHex?.[1] && mappedHex[2]) {
