@@ -147,7 +147,7 @@ export function DatasetAggregateResults({
               {activeMetricColumn ? ` · ${activeMetricColumn.label}` : ""}
             </p>
             {result.headline !== null && (
-              <p className="text-[28px] font-semibold leading-tight tracking-[-0.025em] text-(--t-text) tabular-nums">
+              <p className="text-[28px] font-semibold leading-tight tracking-tight text-(--t-text) tabular-nums">
                 {formatMetricValue(result.headline, op, activeMetricColumn)}
               </p>
             )}

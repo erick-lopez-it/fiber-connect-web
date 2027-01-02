@@ -82,7 +82,7 @@ export function DashboardDayChecklist({ items }: DashboardDayChecklistProps) {
                   </button>
                   <Link href={task.href} className="min-w-0 flex-1 group">
                     <p
-                      className={`text-[14px] font-semibold leading-snug truncate ${
+                      className={`text-sm/snug font-semibold truncate ${
                         checked
                           ? "line-through text-(--t-faint)"
                           : "text-(--t-text) group-hover:underline"

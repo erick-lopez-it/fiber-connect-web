@@ -385,7 +385,7 @@ export default function QuoteDocument({
         </tbody>
       </table>
 
-      <div className="ml-auto w-full max-w-[230px] space-y-1.5 text-[12.5px] tabular-nums">
+      <div className="ml-auto w-full max-w-57.5 space-y-1.5 text-[12.5px] tabular-nums">
         <div className="flex justify-between text-[#555555]">
           <span>Subtotal</span>
           <span>{formatCurrency(totals.subtotal)}</span>

@@ -164,7 +164,7 @@ export function DatasetRecordsView({
       ) : loading ? (
         <div className="t-card rounded-[22px] p-5 space-y-3" aria-busy="true">
           {[0, 1, 2, 3, 4].map((row) => (
-            <div key={row} className="fc-skeleton h-9 w-full rounded-[12px]" />
+            <div key={row} className="fc-skeleton h-9 w-full rounded-xl" />
           ))}
         </div>
       ) : records.length === 0 ? (

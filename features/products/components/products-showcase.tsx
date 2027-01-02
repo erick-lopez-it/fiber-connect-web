@@ -333,7 +333,7 @@ export default function ProductsShowcase({
             <div
               role="status"
               aria-label="Cargando productos"
-              className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 spinner-primary"
+              className="animate-spin rounded-full size-12 border-t-2 border-b-2 spinner-primary"
             ></div>
           </div>
         )}
@@ -344,7 +344,7 @@ export default function ProductsShowcase({
             className="mx-auto w-fit mb-4 sm:mb-5 lg:mb-6 p-3 sm:p-4 bg-white dark:bg-[#141414] border border-gray-200 dark:border-[#2a2a2a] rounded-lg sm:rounded-xl flex items-center gap-2.5 sm:gap-3 shadow-sm"
           >
             <FiAlertCircle
-              className="w-4 h-4 sm:w-5 sm:h-5 text-gray-500 dark:text-gray-400 shrink-0"
+              className="size-4 sm:size-5 text-gray-500 dark:text-gray-400 shrink-0"
               aria-hidden="true"
             />
             <span className="text-xs sm:text-sm font-medium text-gray-700 dark:text-gray-300">
@@ -367,7 +367,7 @@ export default function ProductsShowcase({
             className="max-w-2xl mx-auto mb-4 sm:mb-5 lg:mb-6 p-3 sm:p-4 bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg sm:rounded-xl flex items-center gap-2.5 sm:gap-3"
           >
             <FiAlertCircle
-              className="w-4 h-4 sm:w-5 sm:h-5 text-yellow-600 dark:text-yellow-400 shrink-0"
+              className="size-4 sm:size-5 text-yellow-600 dark:text-yellow-400 shrink-0"
               aria-hidden="true"
             />
             <span className="text-xs sm:text-sm text-yellow-700 dark:text-yellow-300">
@@ -438,7 +438,7 @@ export default function ProductsShowcase({
                           {product.name}
                         </h2>
 
-                        <p className="text-[12px] sm:text-sm mb-3 sm:mb-6 flex-1 line-clamp-2 leading-relaxed">
+                        <p className="text-xs/relaxed sm:text-sm mb-3 sm:mb-6 flex-1 line-clamp-2">
                           {product.description}
                         </p>
 
@@ -479,7 +479,7 @@ export default function ProductsShowcase({
                             {addedToCart[product.id] ? (
                               <>
                                 <TbShoppingCartCheck
-                                  className="w-4 h-4 sm:w-5 sm:h-5"
+                                  className="size-4 sm:size-5"
                                   aria-hidden="true"
                                 />{" "}
                                 Agregado
@@ -489,7 +489,7 @@ export default function ProductsShowcase({
                             ) : (
                               <>
                                 <TbShoppingCartPlus
-                                  className="w-4 h-4 sm:w-5 sm:h-5"
+                                  className="size-4 sm:size-5"
                                   aria-hidden="true"
                                 />{" "}
                                 Agregar

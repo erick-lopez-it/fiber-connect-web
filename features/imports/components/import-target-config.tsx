@@ -32,7 +32,7 @@ export default function ImportTargetConfig({
         <button
           type="button"
           onClick={() => onChangeConfig({ targetKind: "ENTITY" })}
-          className={`flex items-start gap-3 min-w-0 rounded-[16px] p-4 text-left border transition-colors cursor-pointer ${
+          className={`flex items-start gap-3 min-w-0 rounded-2xl p-4 text-left border transition-colors cursor-pointer ${
             config.targetKind === "ENTITY"
               ? "border-(--t-text) bg-(--t-card-2)"
               : "border-(--t-line) bg-transparent hover:bg-(--t-card-2)"
@@ -56,7 +56,7 @@ export default function ImportTargetConfig({
         <button
           type="button"
           onClick={() => onChangeConfig({ targetKind: "DATASET" })}
-          className={`flex items-start gap-3 min-w-0 rounded-[16px] p-4 text-left border transition-colors cursor-pointer ${
+          className={`flex items-start gap-3 min-w-0 rounded-2xl p-4 text-left border transition-colors cursor-pointer ${
             config.targetKind === "DATASET"
               ? "border-(--t-text) bg-(--t-card-2)"
               : "border-(--t-line) bg-transparent hover:bg-(--t-card-2)"

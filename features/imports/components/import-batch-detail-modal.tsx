@@ -63,7 +63,7 @@ export default function ImportBatchDetailModal({
           {metrics.map((m) => (
             <div
               key={m.label}
-              className="rounded-[16px] bg-(--t-card-2) p-3.5 min-w-0"
+              className="rounded-2xl bg-(--t-card-2) p-3.5 min-w-0"
             >
               <div className="flex items-center gap-2">
                 <span
@@ -98,7 +98,7 @@ export default function ImportBatchDetailModal({
         {detail.errors && detail.errors.length > 0 && (
           <div className="rounded-[14px] bg-(--t-bad-soft) p-4 text-[12.5px] text-(--t-bad) space-y-1.5 min-w-0">
             <p className="font-semibold">Errores registrados:</p>
-            <ul className="list-disc pl-5 space-y-0.5 max-h-40 overflow-y-auto tabular-nums break-words">
+            <ul className="list-disc pl-5 space-y-0.5 max-h-40 overflow-y-auto tabular-nums wrap-break-word">
               {detail.errors.map((err, idx) => (
                 <li key={`${err.row ?? err.rowIndex ?? idx}-${err.message}`}>
                   Fila {(err.row ?? err.rowIndex ?? idx) + 1}: {err.message}

@@ -61,7 +61,7 @@ export default function QuotesPipelineBar({ counts }: QuotesPipelineBarProps) {
         </div>
 
         <div>
-          <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums truncate">
+          <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums truncate">
             {formatCurrency(counts.TOTAL_AMOUNT)}
           </p>
           <p className="mt-1.5 text-[12px] text-(--t-muted)">
@@ -102,7 +102,7 @@ export default function QuotesPipelineBar({ counts }: QuotesPipelineBarProps) {
         </div>
 
         <div>
-          <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+          <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
             {approvalRate}%
           </p>
           <p className="mt-1.5 text-[12px] text-(--t-muted)">
@@ -131,7 +131,7 @@ export default function QuotesPipelineBar({ counts }: QuotesPipelineBarProps) {
             </span>
             <div className="min-w-0">
               <h2 className="text-[14.5px] font-semibold leading-tight text-(--t-text) truncate">
-                Embudo comercial
+                Flujo comercial
               </h2>
               <p className="text-[12px] text-(--t-muted) truncate">
                 Distribución actual por estado

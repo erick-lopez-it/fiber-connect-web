@@ -71,7 +71,7 @@ export function DatasetListSidebar({
           return (
             <div
               key={ds.id}
-              className={`flex items-start gap-2 rounded-[16px] px-3 py-3 transition-colors ${
+              className={`flex items-start gap-2 rounded-2xl px-3 py-3 transition-colors ${
                 active ? "bg-(--t-card-2)" : "hover:bg-(--t-hover)"
               }`}
             >

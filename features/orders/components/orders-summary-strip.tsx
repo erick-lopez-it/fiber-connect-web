@@ -53,7 +53,7 @@ export default function OrdersSummaryStrip({
         </div>
 
         <div>
-          <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums truncate">
+          <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums truncate">
             {formatCurrency(paidTotal)}
           </p>
           <p className="mt-1.5 text-[12px] text-(--t-muted) tabular-nums">
@@ -89,7 +89,7 @@ export default function OrdersSummaryStrip({
 
         <div>
           <p
-            className={`text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] tabular-nums truncate ${
+            className={`text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight tabular-nums truncate ${
               unpaidTotal > 0 ? "text-(--t-warn)" : "text-(--t-text)"
             }`}
           >

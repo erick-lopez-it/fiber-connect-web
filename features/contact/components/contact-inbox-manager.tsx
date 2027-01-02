@@ -137,7 +137,7 @@ function ContactInboxManagerInner() {
         <div className="fc-phead-text">
           <SplitHeadline
             text="Mensajes de contacto"
-            className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.06] text-(--t-text)"
+            className="text-[28px] sm:text-[34px] font-semibold tracking-tight leading-[1.06] text-(--t-text)"
           />
           <p className="mt-1.5 text-[13.5px] sm:text-[14px] text-(--t-muted)">
             {inbox.pagination.total}{" "}

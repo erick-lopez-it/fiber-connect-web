@@ -104,14 +104,14 @@ export function ApiKeysSection({
           <button
             type="submit"
             disabled={creatingKey || selectedScopes.length === 0}
-            className="t-btn-primary h-[42px] px-4 text-[13px] shrink-0"
+            className="t-btn-primary h-10.5 px-4 text-[13px] shrink-0"
           >
             <FiPlus className="size-4" aria-hidden="true" />
             {creatingKey ? "Creando…" : "Crear clave"}
           </button>
         </div>
 
-        <div className="rounded-[16px] bg-(--t-card-2) p-3.5 md:p-4 space-y-3">
+        <div className="rounded-2xl bg-(--t-card-2) p-3.5 md:p-4 space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <span className="text-[13px] font-semibold text-(--t-text)">
@@ -159,7 +159,7 @@ export function ApiKeysSection({
           </div>
 
           {hasWildcard && (
-            <p className="rounded-[12px] bg-(--t-card) px-3 py-2 text-[12px] text-(--t-muted)">
+            <p className="rounded-xl bg-(--t-card) px-3 py-2 text-[12px] text-(--t-muted)">
               Esta clave tendrá acceso completo a todos los módulos.
             </p>
           )}
@@ -179,7 +179,7 @@ export function ApiKeysSection({
               return (
                 <div
                   key={group.id}
-                  className="flex flex-wrap items-center justify-between gap-2 rounded-[12px] bg-(--t-card) px-3 py-2 shadow-[inset_0_0_0_1px_var(--t-line)] min-w-0"
+                  className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-(--t-card) px-3 py-2 shadow-[inset_0_0_0_1px_var(--t-line)] min-w-0"
                 >
                   <span className="text-[12.5px] font-medium text-(--t-text) truncate">
                     {group.label}
@@ -230,7 +230,7 @@ export function ApiKeysSection({
       </form>
 
       {revealedKey && (
-        <div className="rounded-[16px] border border-current/20 bg-(--t-good-soft) text-(--t-good) p-3.5 space-y-2">
+        <div className="rounded-2xl border border-current/20 bg-(--t-good-soft) text-(--t-good) p-3.5 space-y-2">
           <p className="text-[12px] font-semibold">
             Copiá tu nueva clave ahora (no volverá a mostrarse):
           </p>

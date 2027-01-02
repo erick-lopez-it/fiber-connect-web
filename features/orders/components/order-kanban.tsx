@@ -161,7 +161,7 @@ export default function OrderKanban({
               </div>
 
               {colOrders.length === 0 ? (
-                <div className="rounded-[16px] border border-dashed border-(--t-line-2) py-10 text-center text-[12.5px] text-(--t-muted)">
+                <div className="rounded-2xl border border-dashed border-(--t-line-2) py-10 text-center text-[12.5px] text-(--t-muted)">
                   Sin órdenes en esta columna
                 </div>
               ) : (
@@ -182,7 +182,7 @@ export default function OrderKanban({
                           setDraggingId(null);
                           setDragOverCol(null);
                         }}
-                        className={`t-dl-card rounded-[16px] p-3.5 space-y-2.5 cursor-grab active:cursor-grabbing ${
+                        className={`t-dl-card rounded-2xl p-3.5 space-y-2.5 cursor-grab active:cursor-grabbing ${
                           !order.isPaid
                             ? "border-l-[3px] border-l-(--t-warn)"
                             : "border-l-[3px] border-l-(--t-good)"

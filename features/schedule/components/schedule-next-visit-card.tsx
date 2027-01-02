@@ -38,7 +38,7 @@ export function ScheduleNextVisitCard({
       {order ? (
         <>
           <div>
-            <p className="text-[30px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+            <p className="text-[30px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
               {order.preferredTime || "A coordinar"}
             </p>
             <p className="text-[12.5px] font-medium text-(--t-muted) mt-1.5 tabular-nums">
@@ -63,7 +63,7 @@ export function ScheduleNextVisitCard({
               href={getOrderWhatsAppUrl(order)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-1.5 h-[34px] px-3.5 rounded-full text-[12.5px] font-semibold bg-(--t-side-accent) text-(--t-on-side-accent) transition-opacity hover:opacity-90"
+              className="inline-flex items-center justify-center gap-1.5 h-8.5 px-3.5 rounded-full text-[12.5px] font-semibold bg-(--t-side-accent) text-(--t-on-side-accent) transition-opacity hover:opacity-90"
             >
               <FiMessageCircle className="size-3.5" />
               Avisar técnico
@@ -71,7 +71,7 @@ export function ScheduleNextVisitCard({
             <button
               type="button"
               onClick={() => onSelectOrder(order)}
-              className="inline-flex items-center justify-center gap-1.5 h-[34px] px-3.5 rounded-full text-[12.5px] font-semibold bg-(--t-card-2) text-(--t-text) ring-1 ring-(--t-line-2) transition-colors hover:bg-(--t-hover) cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 h-8.5 px-3.5 rounded-full text-[12.5px] font-semibold bg-(--t-card-2) text-(--t-text) ring-1 ring-(--t-line-2) transition-colors hover:bg-(--t-hover) cursor-pointer"
             >
               Ver ficha
             </button>

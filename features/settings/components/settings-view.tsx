@@ -137,7 +137,7 @@ function SettingsViewInner({
         <div className="fc-phead-text">
           <SplitHeadline
             text="Configuración"
-            className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.06] text-(--t-text)"
+            className="text-[28px] sm:text-[34px] font-semibold tracking-tight leading-[1.06] text-(--t-text)"
           />
           <p className="mt-1.5 max-w-[70ch] text-[13.5px] sm:text-[14px] text-(--t-muted)">
             {TAB_DESCRIPTIONS[activeTab]}
@@ -177,7 +177,7 @@ function SettingsViewInner({
                     type="button"
                     aria-current={active ? "page" : undefined}
                     onClick={() => setActiveTab(tab.id)}
-                    className={`flex w-full cursor-pointer items-center gap-3 rounded-[16px] px-2.5 py-2 text-left transition-colors ${
+                    className={`flex w-full cursor-pointer items-center gap-3 rounded-2xl px-2.5 py-2 text-left transition-colors ${
                       active
                         ? "bg-(--t-card-2) text-(--t-text)"
                         : "text-(--t-muted) hover:bg-(--t-card-2) hover:text-(--t-text)"

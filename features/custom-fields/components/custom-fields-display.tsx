@@ -57,7 +57,7 @@ export default function CustomFieldsDisplay({
         {visible.map((def) => (
           <div
             key={def.id}
-            className="rounded-[16px] bg-(--t-card-2) ring-1 ring-inset ring-(--t-line) px-3.5 py-2.5 flex flex-col gap-0.5 min-w-0"
+            className="rounded-2xl bg-(--t-card-2) ring-1 ring-inset ring-(--t-line) px-3.5 py-2.5 flex flex-col gap-0.5 min-w-0"
           >
             <dt className="text-[11.5px] font-medium text-(--t-muted) truncate">
               {def.label}

@@ -191,7 +191,7 @@ function CustomFieldsManagerInner() {
     <div ref={containerRef} className="space-y-3 min-w-0">
       <header className="fc-phead">
         <div className="fc-phead-text">
-          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.06] text-(--t-text)">
+          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-tight leading-[1.06] text-(--t-text)">
             Campos personalizados
           </h1>
           <p className="mt-1.5 max-w-[70ch] text-[13.5px] sm:text-[14px] text-(--t-muted)">
@@ -265,7 +265,7 @@ function CustomFieldsManagerInner() {
                     {kpi.label}
                   </p>
                 </div>
-                <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+                <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
                   {kpi.value}
                 </p>
                 <p className="text-[12px] text-(--t-muted) truncate">

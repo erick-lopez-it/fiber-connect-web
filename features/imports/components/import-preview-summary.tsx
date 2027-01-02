@@ -57,7 +57,7 @@ export default function ImportPreviewSummary({
           {preview.warnings.map((w) => (
             <p key={w} className="flex items-start gap-2 min-w-0">
               <FiAlertCircle className="size-3.5 shrink-0 mt-0.5" />
-              <span className="min-w-0 break-words">{w}</span>
+              <span className="min-w-0 wrap-break-word">{w}</span>
             </p>
           ))}
         </div>
@@ -68,7 +68,7 @@ export default function ImportPreviewSummary({
           <p className="font-semibold tabular-nums">
             Errores detectados en el preview ({preview.errors.length}):
           </p>
-          <ul className="list-disc pl-5 space-y-0.5 tabular-nums break-words">
+          <ul className="list-disc pl-5 space-y-0.5 tabular-nums wrap-break-word">
             {preview.errors.slice(0, 5).map((err, idx) => (
               <li key={`${err.row ?? err.rowIndex ?? idx}-${err.message}`}>
                 Fila {(err.row ?? err.rowIndex ?? idx) + 1}

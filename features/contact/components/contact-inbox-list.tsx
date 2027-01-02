@@ -47,7 +47,7 @@ export function ContactInboxList({
         return (
           <div
             key={m.id}
-            className={`t-drow items-start! rounded-[16px] px-2.5 transition-colors ${
+            className={`t-drow items-start! rounded-2xl px-2.5 transition-colors ${
               isSelected ? "bg-(--t-card-2)" : "hover:bg-(--t-hover)"
             }`}
           >

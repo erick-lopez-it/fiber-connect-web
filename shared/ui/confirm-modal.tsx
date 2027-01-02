@@ -57,7 +57,7 @@ export default function ConfirmModal({
         <div className="flex items-start">
           <div className="shrink-0">
             <FiAlertTriangle
-              className="h-5 w-5 sm:h-6 sm:w-6 text-red-600"
+              className="size-5 sm:size-6 text-red-600"
               aria-hidden="true"
             />
           </div>
@@ -84,7 +84,7 @@ export default function ConfirmModal({
             className="shrink-0 ml-1.5 sm:ml-3 p-1 rounded-[10px] transition-colors text-(--text-secondary) hover:text-(--text) hover:bg-(--hover-bg) disabled:opacity-50"
             aria-label="Cerrar diálogo de confirmación"
           >
-            <FiX className="h-4 w-4 sm:h-5 sm:w-5" />
+            <FiX className="size-4 sm:size-5" />
           </button>
         </div>
 
@@ -106,7 +106,7 @@ export default function ConfirmModal({
           >
             {isLoading ? (
               <span className="flex items-center justify-center gap-1.5 sm:gap-2">
-                <span className="animate-spin rounded-full h-3.5 w-3.5 sm:h-4 sm:w-4 border-b-2 border-white" />
+                <span className="animate-spin rounded-full size-3.5 sm:size-4 border-b-2 border-white" />
                 <span className="text-xs sm:text-sm">Procesando...</span>
               </span>
             ) : (

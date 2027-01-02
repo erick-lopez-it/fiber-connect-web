@@ -82,7 +82,7 @@ export default function ImportStepMapping({
           </div>
         </div>
         <div className="overflow-x-auto">
-          <table className="t-table w-full min-w-[680px]">
+          <table className="t-table w-full min-w-170">
             <thead>
               <tr>
                 <th>Columna del archivo</th>

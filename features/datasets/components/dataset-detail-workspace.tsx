@@ -92,7 +92,7 @@ export function DatasetDetailWorkspace({
             <dt className="text-[12px] font-semibold text-(--t-muted)">
               Columnas
             </dt>
-            <dd className="mt-0.5 text-[20px] font-semibold leading-tight tracking-[-0.02em] text-(--t-text) tabular-nums">
+            <dd className="mt-0.5 text-xl/tight font-semibold tracking-[-0.02em] text-(--t-text) tabular-nums">
               {dataset.columns.length.toLocaleString("es-AR")}
             </dd>
           </div>
@@ -100,7 +100,7 @@ export function DatasetDetailWorkspace({
             <dt className="text-[12px] font-semibold text-(--t-muted)">
               Registros
             </dt>
-            <dd className="mt-0.5 text-[20px] font-semibold leading-tight tracking-[-0.02em] text-(--t-text) tabular-nums">
+            <dd className="mt-0.5 text-xl/tight font-semibold tracking-[-0.02em] text-(--t-text) tabular-nums">
               {recordsCount.toLocaleString("es-AR")}
             </dd>
           </div>

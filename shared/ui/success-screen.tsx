@@ -21,8 +21,8 @@ export default function SuccessScreen({
 }: SuccessScreenProps) {
   return (
     <div className="text-center py-4 sm:py-6">
-      <div className="w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-3 sm:mb-4 rounded-full flex items-center justify-center bg-green-100 dark:bg-green-900/20">
-        <FiCheck className="w-6 h-6 sm:w-8 sm:h-8 text-green-600 dark:text-green-400" />
+      <div className="size-12 sm:size-16 mx-auto mb-3 sm:mb-4 rounded-full flex items-center justify-center bg-green-100 dark:bg-green-900/20">
+        <FiCheck className="size-6 sm:size-8 text-green-600 dark:text-green-400" />
       </div>
 
       <h3 className="text-base sm:text-lg font-semibold mb-2 text-(--text)">

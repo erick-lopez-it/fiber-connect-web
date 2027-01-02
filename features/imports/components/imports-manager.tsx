@@ -44,7 +44,7 @@ function ImportsManagerInner() {
     <div ref={containerRef} className="min-w-0 space-y-3">
       <header className="fc-phead">
         <div className="fc-phead-text">
-          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.06] text-(--t-text)">
+          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-tight leading-[1.06] text-(--t-text)">
             Importaciones
           </h1>
           <p className="mt-1.5 text-[13.5px] sm:text-[14px] text-(--t-muted)">

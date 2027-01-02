@@ -44,7 +44,7 @@ export function DashboardPageHeader({
       <div className="fc-phead-text">
         <SplitHeadline
           text="Resumen"
-          className="text-[22px] min-[761px]:text-[clamp(28px,2.6vw,36px)] font-semibold leading-[1.06] tracking-[-0.025em] text-(--t-text)"
+          className="text-[22px] min-[761px]:text-[clamp(28px,2.6vw,36px)] font-semibold leading-[1.06] tracking-tight text-(--t-text)"
         />
         <p className="mt-1.5 max-w-[70ch] text-[13.5px] sm:text-[14px] text-(--t-muted)">
           {totalPendingAll} órdenes pendientes · {stats.outOfStockProducts} sin
@@ -114,7 +114,7 @@ export function DashboardRevenueAccentCard({
         <AnimatedCounter
           value={stats.totalRevenue}
           formatter={(v) => formatCurrency(Math.round(v))}
-          className="text-[34px] sm:text-[38px] min-[1800px]:text-[46px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) truncate"
+          className="text-[34px] sm:text-[38px] min-[1800px]:text-[46px] font-semibold leading-none tracking-tight text-(--t-text) truncate"
         />
         <div className="text-right shrink-0 leading-tight space-y-0.5">
           <p className="text-[13.5px] min-[1800px]:text-[14.5px] font-semibold text-(--t-text) whitespace-nowrap">
@@ -235,7 +235,7 @@ export function DashboardCollectionsRingCard({
             <AnimatedCounter
               value={paidPercent}
               formatter={(v) => `${Math.round(v)}%`}
-              className="text-[36px] min-[1800px]:text-[44px] font-semibold leading-none tracking-[-0.025em] text-(--t-text)"
+              className="text-[36px] min-[1800px]:text-[44px] font-semibold leading-none tracking-tight text-(--t-text)"
             />
             <span className="mt-1 text-[13.5px] min-[1800px]:text-[14.5px] font-medium text-(--t-muted)">
               Cobrado

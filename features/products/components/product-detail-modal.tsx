@@ -60,7 +60,7 @@ export default function ProductDetailModal({
               onClick={onClose}
               className="p-1 sm:p-1.5 rounded-lg transition-colors shrink-0 text-(--text-secondary) hover:text-(--text) hover:bg-(--hover-bg)"
             >
-              <FiX className="w-4 h-4 sm:w-5 sm:h-5" />
+              <FiX className="size-4 sm:size-5" />
             </button>
           </div>
 
@@ -88,7 +88,7 @@ export default function ProductDetailModal({
                 <h4 className="text-xs sm:text-sm lg:text-base font-bold mb-1 sm:mb-1.5 text-(--text)">
                   Descripción
                 </h4>
-                <p className="text-xs sm:text-sm leading-relaxed text-(--text-secondary)">
+                <p className="text-xs/relaxed sm:text-sm text-(--text-secondary)">
                   {selectedProduct.description}
                 </p>
               </div>
@@ -129,14 +129,14 @@ export default function ProductDetailModal({
                   >
                     {addedToCart[selectedProduct.id] ? (
                       <>
-                        <TbShoppingCartCheck className="w-4 h-4 sm:w-5 sm:h-5 lg:w-6 lg:h-6" />
+                        <TbShoppingCartCheck className="size-4 sm:size-5 lg:size-6" />
                         <span className="text-xs sm:text-sm font-semibold">
                           Agregado
                         </span>
                       </>
                     ) : (
                       <>
-                        <TbShoppingCartPlus className="w-4 h-4 sm:w-5 sm:h-5 lg:w-6 lg:h-6" />
+                        <TbShoppingCartPlus className="size-4 sm:size-5 lg:size-6" />
                         <span className="text-xs sm:text-sm font-semibold">
                           Agregar
                         </span>

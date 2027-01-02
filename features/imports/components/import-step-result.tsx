@@ -120,7 +120,7 @@ export default function ImportStepResult({
         {metrics.map((m) => (
           <div
             key={m.label}
-            className="rounded-[16px] bg-(--t-card-2) p-4 min-w-0"
+            className="rounded-2xl bg-(--t-card-2) p-4 min-w-0"
           >
             <div className="flex items-center gap-2">
               <span
@@ -157,7 +157,7 @@ export default function ImportStepResult({
           <p className="text-[13px] font-semibold text-(--t-bad) tabular-nums">
             Detalle de filas con error ({result.errors.length})
           </p>
-          <ul className="text-[12.5px] text-(--t-bad) list-disc pl-5 space-y-1 max-h-48 overflow-y-auto tabular-nums break-words">
+          <ul className="text-[12.5px] text-(--t-bad) list-disc pl-5 space-y-1 max-h-48 overflow-y-auto tabular-nums wrap-break-word">
             {result.errors.map((err, idx) => (
               <li key={`${err.row ?? err.rowIndex ?? idx}-${err.message}`}>
                 Fila {(err.row ?? err.rowIndex ?? idx) + 1}

@@ -96,7 +96,7 @@ export default function ProductOrderModal({
             className="p-1 sm:p-1.5 rounded-lg shrink-0 transition-colors text-(--text-secondary) hover:text-(--text) hover:bg-(--hover-bg)"
             aria-label="Cerrar modal de compra"
           >
-            <FiX aria-hidden="true" className="w-4 h-4 sm:w-5" />
+            <FiX aria-hidden="true" className="size-4 sm:w-5" />
           </button>
         </div>
 
@@ -146,7 +146,7 @@ export default function ProductOrderModal({
               <div className="flex items-center gap-1.5 sm:gap-2">
                 <FiAlertCircle
                   aria-hidden="true"
-                  className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0"
+                  className="size-3.5 sm:size-4 shrink-0"
                 />
                 <span className="text-xs sm:text-sm">{orderError}</span>
               </div>
@@ -186,17 +186,17 @@ export default function ProductOrderModal({
                         <div className="flex items-center gap-2 sm:gap-3 flex-1 pr-6 sm:pr-8 min-w-0">
                           <method.Icon
                             aria-hidden="true"
-                            className="w-4 h-4 sm:w-5 sm:h-5 shrink-0 text-(--primary)"
+                            className="size-4 sm:size-5 shrink-0 text-(--primary)"
                           />
-                          <span className="text-xs sm:text-sm font-medium leading-tight truncate text-(--text)">
+                          <span className="text-xs/tight sm:text-sm font-medium truncate text-(--text)">
                             {method.label}
                           </span>
                         </div>
                         {selected && (
-                          <div className="absolute top-2 sm:top-2.5 right-2 sm:right-2.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full flex items-center justify-center shrink-0 bg-(--primary)">
+                          <div className="absolute top-2 sm:top-2.5 right-2 sm:right-2.5 size-4 sm:size-5 rounded-full flex items-center justify-center shrink-0 bg-(--primary)">
                             <FiCheck
                               aria-hidden="true"
-                              className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-white"
+                              className="size-2.5 sm:size-3 text-white"
                             />
                           </div>
                         )}
@@ -298,7 +298,7 @@ export default function ProductOrderModal({
                 >
                   <FiAlertCircle
                     aria-hidden="true"
-                    className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-red-600 dark:text-red-400 shrink-0 mt-0.5"
+                    className="size-3.5 sm:size-4 text-red-600 dark:text-red-400 shrink-0 mt-0.5"
                   />
                   <p className="text-xs sm:text-sm text-red-700 dark:text-red-300">
                     {error}
@@ -325,7 +325,7 @@ export default function ProductOrderModal({
                     <>
                       <span
                         aria-hidden="true"
-                        className="w-3.5 h-3.5 sm:w-4 sm:h-4 border-2 border-white border-t-transparent rounded-full animate-spin"
+                        className="size-3.5 sm:size-4 border-2 border-white border-t-transparent rounded-full animate-spin"
                       />
                       <span className="text-xs sm:text-sm">Procesando...</span>
                     </>

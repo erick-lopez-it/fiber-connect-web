@@ -78,7 +78,7 @@ export function ReportsPerformanceTab({ stats }: ReportsPerformanceTabProps) {
 
           <div className="flex items-center gap-2.5 min-w-0">
             <i className="t-tick h-7!" aria-hidden="true" />
-            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums truncate">
+            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums truncate">
               {formatCurrency(stats.totalRevenue)}
             </p>
           </div>
@@ -127,7 +127,7 @@ export function ReportsPerformanceTab({ stats }: ReportsPerformanceTabProps) {
             </span>
           </div>
 
-          <p className="text-[30px] sm:text-[34px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+          <p className="text-[30px] sm:text-[34px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
             {stats.totalOrders.toLocaleString("es-AR")}
           </p>
 
@@ -182,7 +182,7 @@ export function ReportsPerformanceTab({ stats }: ReportsPerformanceTabProps) {
           </div>
 
           <div className="min-w-0">
-            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums truncate">
+            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums truncate">
               {formatCurrency(stats.averageOrderValue)}
             </p>
             <p className="mt-2 text-[12px] font-medium text-(--t-muted)">

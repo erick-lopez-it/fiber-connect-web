@@ -120,7 +120,7 @@ export default function CustomFieldFormModal({
             <div className="min-w-0">
               <h2
                 id={titleId}
-                className="text-[18px] sm:text-[20px] font-semibold tracking-[-0.02em] leading-tight text-(--t-text) truncate"
+                className="text-lg/tight sm:text-[20px] font-semibold tracking-[-0.02em] text-(--t-text) truncate"
               >
                 {isEditing
                   ? "Editar campo personalizado"

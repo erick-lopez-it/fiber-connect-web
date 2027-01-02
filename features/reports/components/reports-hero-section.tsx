@@ -108,7 +108,7 @@ export function ReportsHeroSection({
 
             <div className="flex items-center gap-2.5 min-w-0">
               <i className="t-tick h-6!" aria-hidden="true" />
-              <span className="text-[26px] sm:text-[30px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums truncate">
+              <span className="text-[26px] sm:text-[30px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums truncate">
                 {activeMetricObj.value}
               </span>
             </div>
@@ -172,7 +172,7 @@ export function ReportsHeroSection({
                   type="button"
                   aria-pressed={active}
                   onClick={() => onSelectMetric(item.id)}
-                  className={`flex items-center gap-3 w-full text-left rounded-[16px] px-3 py-2.5 transition-colors cursor-pointer min-w-0 ${
+                  className={`flex items-center gap-3 w-full text-left rounded-2xl px-3 py-2.5 transition-colors cursor-pointer min-w-0 ${
                     active ? "bg-(--t-card-2)" : "hover:bg-(--t-card-2)/70"
                   }`}
                 >

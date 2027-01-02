@@ -36,7 +36,7 @@ export default function CustomerFormFields({
     "customer-input block px-2.5 pb-2.5 pt-4 w-full bg-transparent rounded-lg text-xs sm:text-sm appearance-none peer";
 
   const labelClass =
-    "inline-flex items-center absolute text-xs sm:text-sm duration-300 transform -translate-y-4 scale-75 top-2 z-10 origin-[0] px-2 peer-focus:px-2 peer-placeholder-shown:scale-100 peer-placeholder-shown:-translate-y-1/2 peer-placeholder-shown:top-1/2 peer-focus:top-2 peer-focus:scale-75 peer-focus:-translate-y-4 start-1 customer-label pointer-events-none";
+    "inline-flex items-center absolute text-xs sm:text-sm duration-300 transform -translate-y-4 scale-75 top-2 z-10 origin-left px-2 peer-focus:px-2 peer-placeholder-shown:scale-100 peer-placeholder-shown:-translate-y-1/2 peer-placeholder-shown:top-1/2 peer-focus:top-2 peer-focus:scale-75 peer-focus:-translate-y-4 inset-s-1 customer-label pointer-events-none";
 
   return (
     <div className="space-y-2.5 sm:space-y-3 lg:space-y-4">
@@ -68,7 +68,7 @@ export default function CustomerFormFields({
             >
               <FiUser
                 aria-hidden="true"
-                className="w-3.5 h-3.5 sm:w-4 sm:h-4 me-1.5 text-gray-400"
+                className="size-3.5 sm:size-4 me-1.5 text-gray-400"
               />
               Nombre
             </label>
@@ -111,7 +111,7 @@ export default function CustomerFormFields({
             >
               <FiUser
                 aria-hidden="true"
-                className="w-3.5 h-3.5 sm:w-4 sm:h-4 me-1.5 text-gray-400"
+                className="size-3.5 sm:size-4 me-1.5 text-gray-400"
               />
               Apellido
             </label>
@@ -155,7 +155,7 @@ export default function CustomerFormFields({
           >
             <FiPhone
               aria-hidden="true"
-              className="w-3.5 h-3.5 sm:w-4 sm:h-4 me-1.5 text-gray-400"
+              className="size-3.5 sm:size-4 me-1.5 text-gray-400"
             />
             Celular
           </label>
@@ -198,7 +198,7 @@ export default function CustomerFormFields({
           >
             <FiMail
               aria-hidden="true"
-              className="w-3.5 h-3.5 sm:w-4 sm:h-4 me-1.5 text-gray-400"
+              className="size-3.5 sm:size-4 me-1.5 text-gray-400"
             />
             Email
             <span className="ms-1.5 text-[10px] sm:text-[11px] font-normal text-(--text-secondary)">
@@ -244,7 +244,7 @@ export default function CustomerFormFields({
             >
               <FiMapPin
                 aria-hidden="true"
-                className="w-3.5 h-3.5 sm:w-4 sm:h-4 me-1.5 text-gray-400"
+                className="size-3.5 sm:size-4 me-1.5 text-gray-400"
               />
               {addressLabel}
             </label>

@@ -309,7 +309,7 @@ export default function LoginForm() {
               <AuthBrandLogo size={32} cls="size-8" />
             </div>
             {showOTP ? (
-              <h1 className="text-[20px] sm:text-[21px] font-semibold tracking-tight leading-snug text-(--a-text) wrap-break-word text-balance">
+              <h1 className="text-xl/snug sm:text-[21px] font-semibold tracking-tight text-(--a-text) wrap-break-word text-balance">
                 {maskedEmail
                   ? `Escribe el código que hemos enviado a ${maskedEmail}`
                   : "Escribe el código que hemos enviado a tu correo"}

@@ -226,7 +226,7 @@ export function ProfileView({ embedded = false }: { embedded?: boolean }) {
         <div className="fc-phead-text">
           <SplitHeadline
             text="Mi perfil"
-            className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.06] text-(--t-text)"
+            className="text-[28px] sm:text-[34px] font-semibold tracking-tight leading-[1.06] text-(--t-text)"
           />
           <p className="mt-1.5 max-w-[70ch] text-[13.5px] sm:text-[14px] text-(--t-muted)">
             Identidad, datos personales, contraseña, sesiones activas y claves

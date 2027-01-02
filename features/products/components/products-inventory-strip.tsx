@@ -102,7 +102,7 @@ export function ProductsInventoryStrip({
         </div>
 
         <div>
-          <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums truncate">
+          <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums truncate">
             {formatCurrency(counts.STOCK_VALUE)}
           </p>
           <p className="mt-1.5 text-[12px] text-(--t-muted)">
@@ -170,7 +170,7 @@ export function ProductsInventoryStrip({
                 type="button"
                 aria-pressed={active}
                 onClick={() => onSelectFilter(folder.id)}
-                className={`rounded-[16px] p-3 text-left transition-all cursor-pointer flex flex-col justify-between gap-2 min-w-0 ${
+                className={`rounded-2xl p-3 text-left transition-all cursor-pointer flex flex-col justify-between gap-2 min-w-0 ${
                   active
                     ? "bg-(--t-primary) text-(--t-on-primary) shadow-sm"
                     : "bg-(--t-card-2) text-(--t-text) hover:bg-(--t-hover)"

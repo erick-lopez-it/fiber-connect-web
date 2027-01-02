@@ -24,7 +24,7 @@ export function StatCard({
           <p className="text-[12px] sm:text-[12.5px] font-semibold text-(--t-muted) mb-1 truncate">
             {title}
           </p>
-          <p className="text-[24px] md:text-[26px] font-semibold leading-[1.08] tracking-[-0.025em] text-(--t-text) tabular-nums truncate">
+          <p className="text-[24px] md:text-[26px] font-semibold leading-[1.08] tracking-tight text-(--t-text) tabular-nums truncate">
             {value}
           </p>
         </div>

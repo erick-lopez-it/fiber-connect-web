@@ -320,7 +320,7 @@ export default function ProductOrderDetailModal({
                 {customFieldEntries.map(([key, value]) => (
                   <div key={key} className="flex justify-between gap-4">
                     <span className="text-[#5f5f5f]">{key}</span>
-                    <span className="font-medium text-[#111111] text-right break-words">
+                    <span className="font-medium text-[#111111] text-right wrap-break-word">
                       {formatCustomFieldValue(value)}
                     </span>
                   </div>

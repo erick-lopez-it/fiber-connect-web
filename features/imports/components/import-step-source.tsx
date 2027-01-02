@@ -245,7 +245,7 @@ export default function ImportStepSource({
             const file = e.dataTransfer.files?.[0];
             if (file) onSelectFile(file);
           }}
-          className={`flex flex-col items-center justify-center gap-2.5 rounded-[16px] border border-dashed px-4 sm:px-6 py-8 text-center cursor-pointer transition-colors focus-within:ring-2 focus-within:ring-(--t-text) focus-within:border-(--t-text) ${
+          className={`flex flex-col items-center justify-center gap-2.5 rounded-2xl border border-dashed px-4 sm:px-6 py-8 text-center cursor-pointer transition-colors focus-within:ring-2 focus-within:ring-(--t-text) focus-within:border-(--t-text) ${
             isDragging
               ? "border-(--t-text) bg-(--t-hover)"
               : "border-(--t-line-2) bg-(--t-card-2) hover:bg-(--t-hover)"
@@ -282,7 +282,7 @@ export default function ImportStepSource({
             className="rounded-[14px] bg-(--t-bad-soft) px-4 py-3 text-[13px] text-(--t-bad) flex items-start gap-2.5 min-w-0"
           >
             <FiAlertTriangle className="size-4 shrink-0 mt-0.5" />
-            <span className="min-w-0 break-words">{parseError}</span>
+            <span className="min-w-0 wrap-break-word">{parseError}</span>
           </div>
         )}
 

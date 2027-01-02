@@ -54,7 +54,7 @@ export function ScheduleToolbar({
         <div className="fc-phead-text">
           <SplitHeadline
             text="Agenda"
-            className="text-[28px] sm:text-[34px] font-semibold leading-[1.06] tracking-[-0.025em] text-(--t-text)"
+            className="text-[28px] sm:text-[34px] font-semibold leading-[1.06] tracking-tight text-(--t-text)"
           />
           <p className="mt-1.5 max-w-[70ch] text-[13.5px] sm:text-[14px] text-(--t-muted)">
             {metrics.todayCount} hoy · {metrics.weekCount} esta semana ·{" "}
@@ -82,14 +82,14 @@ export function ScheduleToolbar({
               <span className="t-disc">
                 <FiClock className="size-4" />
               </span>
-              <h2 className="text-[14px] font-semibold leading-tight text-(--t-text) truncate">
+              <h2 className="text-sm/tight font-semibold text-(--t-text) truncate">
                 Visitas hoy
               </h2>
             </div>
             <i className="t-tick h-3.5!" aria-hidden="true" />
           </div>
           <div>
-            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
               {metrics.todayCount}
             </p>
             <p className="mt-1.5 text-[12px] text-(--t-muted) truncate">
@@ -107,14 +107,14 @@ export function ScheduleToolbar({
               <span className="t-disc">
                 <FiCalendar className="size-4" />
               </span>
-              <h2 className="text-[14px] font-semibold leading-tight text-(--t-text) truncate">
+              <h2 className="text-sm/tight font-semibold text-(--t-text) truncate">
                 Esta semana
               </h2>
             </div>
             <i className="t-tick t-tick-ink h-3.5!" aria-hidden="true" />
           </div>
           <div>
-            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
               {metrics.weekCount}
             </p>
             <p className="mt-1.5 text-[12px] text-(--t-muted) truncate">
@@ -132,7 +132,7 @@ export function ScheduleToolbar({
               <span className="t-disc">
                 <FiInbox className="size-4" />
               </span>
-              <h2 className="text-[14px] font-semibold leading-tight text-(--t-text) truncate">
+              <h2 className="text-sm/tight font-semibold text-(--t-text) truncate">
                 Sin fecha
               </h2>
             </div>
@@ -140,7 +140,7 @@ export function ScheduleToolbar({
           </div>
           <div>
             <p
-              className={`text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] tabular-nums ${
+              className={`text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight tabular-nums ${
                 metrics.unscheduledCount > 0
                   ? "text-(--t-warn)"
                   : "text-(--t-text)"
@@ -163,14 +163,14 @@ export function ScheduleToolbar({
               <span className="t-disc">
                 <FiCheckCircle className="size-4" />
               </span>
-              <h2 className="text-[14px] font-semibold leading-tight text-(--t-text) truncate">
+              <h2 className="text-sm/tight font-semibold text-(--t-text) truncate">
                 Completadas
               </h2>
             </div>
             <i className="t-tick t-tick-muted h-3.5!" aria-hidden="true" />
           </div>
           <div>
-            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
               {metrics.completedCount}
             </p>
             <p className="mt-1.5 text-[12px] text-(--t-muted) truncate">

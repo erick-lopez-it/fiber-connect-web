@@ -215,7 +215,7 @@ export function DashboardPinnedDatasets() {
 
             {widget.chartType === "kpi" || widget.rows.length === 0 ? (
               <div className="py-2.5 min-w-0">
-                <p className="text-[26px] sm:text-[30px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums truncate">
+                <p className="text-[26px] sm:text-[30px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums truncate">
                   {widget.headline !== null
                     ? formatWidgetValue(widget, widget.headline)
                     : "—"}

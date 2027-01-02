@@ -390,9 +390,9 @@ function DashboardCommandPaletteDialog({
       onClose={onClose}
       onKeyDown={handleKeyDown}
       ariaLabel="Buscador rápido"
-      className="w-[calc(100vw-20px)] max-w-[580px] mt-3 sm:mt-[10vh] mb-auto"
+      className="w-[calc(100vw-20px)] max-w-145 mt-3 sm:mt-[10vh] mb-auto"
     >
-      <div className="relative flex flex-col max-h-[min(80dvh,560px)] w-full rounded-[24px] bg-(--t-card) text-(--t-text) shadow-[var(--t-shadow-pop),inset_0_0_0_1px_var(--t-line)] overflow-hidden">
+      <div className="relative flex flex-col max-h-[min(80dvh,560px)] w-full rounded-3xl bg-(--t-card) text-(--t-text) shadow-[var(--t-shadow-pop),inset_0_0_0_1px_var(--t-line)] overflow-hidden">
         <div className="flex shrink-0 items-center gap-3 px-4 h-14 border-b border-(--t-line)">
           <FiSearch className="text-(--t-muted) shrink-0 size-4.5" />
           <input

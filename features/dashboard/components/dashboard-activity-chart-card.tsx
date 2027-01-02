@@ -92,7 +92,7 @@ export function DashboardActivityChartCard({
           <div className="flex items-center gap-2.5 min-w-0">
             <i className="t-tick h-6!" aria-hidden="true" />
             <div className="flex items-baseline gap-2 min-w-0">
-              <span className="text-[30px] sm:text-[34px] min-[1800px]:text-[40px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+              <span className="text-[30px] sm:text-[34px] min-[1800px]:text-[40px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
                 {chartMetric === "revenue"
                   ? formatCurrency(stats.paidRevenue)
                   : stats.paidOrders}
@@ -106,7 +106,7 @@ export function DashboardActivityChartCard({
           <div className="flex items-center gap-2.5 min-w-0">
             <i className="t-tick t-tick-2 h-6!" aria-hidden="true" />
             <div className="flex items-baseline gap-2 min-w-0">
-              <span className="text-[30px] sm:text-[34px] min-[1800px]:text-[40px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+              <span className="text-[30px] sm:text-[34px] min-[1800px]:text-[40px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
                 {chartMetric === "revenue"
                   ? formatCurrency(stats.pendingRevenue)
                   : stats.totalOrders}

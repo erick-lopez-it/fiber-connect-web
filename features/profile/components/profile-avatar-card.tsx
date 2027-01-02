@@ -105,7 +105,7 @@ export function ProfileAvatarCard({
 
         <div className="min-w-0 space-y-1.5">
           <div className="flex flex-wrap items-center gap-2">
-            <h2 className="text-[20px] sm:text-[22px] font-semibold tracking-[-0.02em] leading-tight text-(--t-text) truncate">
+            <h2 className="text-xl/tight sm:text-[22px] font-semibold tracking-[-0.02em] text-(--t-text) truncate">
               {displayName}
             </h2>
             <span className="t-pill bg-(--t-side-accent) text-(--t-on-side-accent) shrink-0">

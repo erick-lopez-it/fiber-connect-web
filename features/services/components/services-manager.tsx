@@ -57,7 +57,7 @@ function ServicesManagerInner() {
         <div className="fc-phead-text">
           <SplitHeadline
             text="Servicios"
-            className="text-[28px] sm:text-[34px] font-semibold leading-[1.06] tracking-[-0.025em] text-(--t-text)"
+            className="text-[28px] sm:text-[34px] font-semibold leading-[1.06] tracking-tight text-(--t-text)"
           />
           <p className="mt-1.5 max-w-[70ch] text-[13.5px] sm:text-[14px] text-(--t-muted)">
             {state.counts.ACTIVE} activos · {state.counts.INACTIVE} inactivos ·{" "}
@@ -95,7 +95,7 @@ function ServicesManagerInner() {
               <span className="t-disc">
                 <FiCheckCircle className="size-4" />
               </span>
-              <h2 className="text-[14px] font-semibold leading-tight text-(--t-text) truncate">
+              <h2 className="text-sm/tight font-semibold text-(--t-text) truncate">
                 Activos
               </h2>
             </div>
@@ -110,7 +110,7 @@ function ServicesManagerInner() {
             </span>
           </div>
           <div>
-            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
               {state.counts.ACTIVE}
             </p>
             <p className="mt-1.5 text-[12px] text-(--t-muted) truncate">
@@ -128,14 +128,14 @@ function ServicesManagerInner() {
               <span className="t-disc">
                 <FiLayers className="size-4" />
               </span>
-              <h2 className="text-[14px] font-semibold leading-tight text-(--t-text) truncate">
+              <h2 className="text-sm/tight font-semibold text-(--t-text) truncate">
                 Solicitudes
               </h2>
             </div>
             <i className="t-tick h-3.5!" aria-hidden="true" />
           </div>
           <div>
-            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
               {state.counts.TOTAL_REQUESTS}
             </p>
             <p className="mt-1.5 text-[12px] text-(--t-muted) truncate">
@@ -153,7 +153,7 @@ function ServicesManagerInner() {
               <span className="t-disc">
                 <FiClock className="size-4" />
               </span>
-              <h2 className="text-[14px] font-semibold leading-tight text-(--t-text) truncate">
+              <h2 className="text-sm/tight font-semibold text-(--t-text) truncate">
                 Pendientes
               </h2>
             </div>
@@ -161,7 +161,7 @@ function ServicesManagerInner() {
           </div>
           <div>
             <p
-              className={`text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] tabular-nums ${
+              className={`text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight tabular-nums ${
                 state.counts.PENDING_REQUESTS > 0
                   ? "text-(--t-warn)"
                   : "text-(--t-text)"
@@ -184,14 +184,14 @@ function ServicesManagerInner() {
               <span className="t-disc">
                 <FiPauseCircle className="size-4" />
               </span>
-              <h2 className="text-[14px] font-semibold leading-tight text-(--t-text) truncate">
+              <h2 className="text-sm/tight font-semibold text-(--t-text) truncate">
                 Inactivos
               </h2>
             </div>
             <i className="t-tick t-tick-muted h-3.5!" aria-hidden="true" />
           </div>
           <div>
-            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums">
+            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums">
               {state.counts.INACTIVE}
             </p>
             <p className="mt-1.5 text-[12px] text-(--t-muted) truncate">

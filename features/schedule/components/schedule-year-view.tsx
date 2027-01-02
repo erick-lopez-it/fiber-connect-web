@@ -85,7 +85,7 @@ export function ScheduleYearView({
                     onClick={() => onSelectDay(cell.date, cell.key)}
                     title={`${cell.date.getDate()} de ${monthData.name.toLowerCase()} · ${countLabel}`}
                     aria-label={`${cell.date.getDate()} de ${monthData.name.toLowerCase()}, ${countLabel}`}
-                    className={`relative h-7 w-7 mx-auto rounded-full flex items-center justify-center text-[11.5px] transition-colors cursor-pointer ${
+                    className={`relative size-7 mx-auto rounded-full flex items-center justify-center text-[11.5px] transition-colors cursor-pointer ${
                       isToday
                         ? "bg-(--t-primary) text-(--t-on-primary) font-bold"
                         : hasOrders

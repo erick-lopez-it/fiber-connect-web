@@ -38,7 +38,7 @@ export default function CustomFieldsTable({
 
             return (
               <tr key={def.id} data-row>
-                <td className="min-w-[180px]">
+                <td className="min-w-45">
                   <div className="font-semibold text-(--t-text)">
                     {def.label}
                   </div>

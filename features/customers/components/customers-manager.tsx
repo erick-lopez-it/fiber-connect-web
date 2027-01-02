@@ -178,7 +178,7 @@ function CustomersManagerInner() {
         <div className="fc-phead-text">
           <SplitHeadline
             text="Clientes"
-            className="text-[28px] sm:text-[34px] font-semibold leading-[1.06] tracking-[-0.025em] text-(--t-text)"
+            className="text-[28px] sm:text-[34px] font-semibold leading-[1.06] tracking-tight text-(--t-text)"
           />
           <p className="mt-1.5 max-w-[70ch] text-[13.5px] sm:text-[14px] text-(--t-muted)">
             {metrics.total} clientes · {metrics.recurring} recurrentes ·{" "}
@@ -227,7 +227,7 @@ function CustomersManagerInner() {
           </div>
 
           <div>
-            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] text-(--t-text) tabular-nums truncate">
+            <p className="text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight text-(--t-text) tabular-nums truncate">
               {formatCurrency(metrics.totalBilled)}
             </p>
             <p className="mt-1.5 text-[12px] text-(--t-muted) tabular-nums">
@@ -256,7 +256,7 @@ function CustomersManagerInner() {
 
           <div>
             <p
-              className={`text-[28px] sm:text-[32px] font-semibold leading-none tracking-[-0.025em] tabular-nums truncate ${
+              className={`text-[28px] sm:text-[32px] font-semibold leading-none tracking-tight tabular-nums truncate ${
                 metrics.totalPending > 0 ? "text-(--t-warn)" : "text-(--t-text)"
               }`}
             >

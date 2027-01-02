@@ -36,7 +36,7 @@ export function DatasetsToolbarHeader({
     <>
       <header className="fc-phead">
         <div className="fc-phead-text">
-          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.06] text-(--t-text)">
+          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-tight leading-[1.06] text-(--t-text)">
             Datasets
           </h1>
           <p className="mt-1.5 text-[13.5px] sm:text-[14px] text-(--t-muted) tabular-nums">
@@ -76,7 +76,7 @@ export function DatasetsToolbarHeader({
                 <p className="text-[12px] font-semibold text-(--t-muted) truncate">
                   {kpi.label}
                 </p>
-                <p className="text-[24px] font-semibold leading-tight tracking-[-0.02em] text-(--t-text) tabular-nums">
+                <p className="text-2xl/tight font-semibold tracking-[-0.02em] text-(--t-text) tabular-nums">
                   {kpi.value.toLocaleString("es-AR")}
                 </p>
               </div>

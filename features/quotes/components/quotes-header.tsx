@@ -47,7 +47,7 @@ export default function QuotesHeader({
         <div className="fc-phead-text">
           <SplitHeadline
             text="Presupuestos"
-            className="text-[28px] sm:text-[34px] font-semibold leading-[1.06] tracking-[-0.025em] text-(--t-text)"
+            className="text-[28px] sm:text-[34px] font-semibold leading-[1.06] tracking-tight text-(--t-text)"
           />
           <p className="mt-1.5 max-w-[70ch] text-[13.5px] sm:text-[14px] text-(--t-muted)">
             {counts.ALL} presupuestos · {counts.APPROVED} aprobados ·{" "}

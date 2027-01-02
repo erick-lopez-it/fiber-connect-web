@@ -82,7 +82,7 @@ function UsersWorkspace({
           </header>
 
           <section className="t-card rounded-[22px] p-4 md:p-5 min-w-0">
-            <dl className="grid grid-cols-2 gap-x-4 gap-y-4 lg:grid-cols-4 lg:divide-x lg:divide-(--t-line)">
+            <dl className="grid grid-cols-2 gap-4 lg:grid-cols-4 lg:divide-x lg:divide-(--t-line)">
               {[
                 { label: "Usuarios totales", value: state.counts.ALL },
                 { label: "Super Admin", value: state.counts.SUPER_ADMIN },
@@ -211,7 +211,7 @@ function UsersManagerPage() {
       syncUrl={true}
       renderHeader={(counts) => (
         <>
-          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.06] text-(--t-text)">
+          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-tight leading-[1.06] text-(--t-text)">
             Usuarios y roles
           </h1>
           <p className="mt-1.5 max-w-[70ch] text-[13.5px] sm:text-[14px] text-(--t-muted)">
