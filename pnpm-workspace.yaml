@@ -3,3 +3,4 @@ allowBuilds:
   sharp: true
   unrs-resolver: false
 minimumReleaseAge: 1440
+nodeLinker: hoisted
