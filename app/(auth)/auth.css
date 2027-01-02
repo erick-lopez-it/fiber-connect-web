@@ -1,0 +1,525 @@
+@layer components {
+  .fc-auth {
+    --a-bg: #eef0f4;
+    --a-card: #ffffff;
+    --a-card-2: #f4f5f7;
+    --a-hover: #eceef2;
+    --a-line: rgb(24 24 27 / 0.08);
+    --a-line-2: rgb(24 24 27 / 0.14);
+
+    --a-input-bg: #ffffff;
+    --a-essential-base: #18181b;
+    --a-essential-subdued: #8c909c;
+    --a-essential-filled: #6e727e;
+    --a-essential-negative: #e91429;
+    --a-essential-positive: #16a34a;
+
+    --a-text: #18181b;
+    --a-muted: #646770;
+    --a-faint: #757882;
+
+    --a-primary: #18181b;
+    --a-primary-hi: #2e2e34;
+    --a-on-primary: #ffffff;
+    --a-link: #3f3f46;
+    --a-link-hover: #18181b;
+
+    --a-bad: var(--a-essential-negative);
+    --a-good: var(--a-essential-positive);
+    --a-warn: #a16207;
+
+    --a-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+    font-family:
+      var(--font-urbanist), system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-variant-numeric: tabular-nums;
+    -webkit-font-smoothing: antialiased;
+    background-color: var(--a-bg);
+    color: var(--a-text);
+  }
+
+  .dark .fc-auth {
+    --a-bg: #0c0c0e;
+    --a-card: #161619;
+    --a-card-2: #1e1e23;
+    --a-hover: #27272e;
+    --a-line: rgb(255 255 255 / 0.08);
+    --a-line-2: rgb(255 255 255 / 0.14);
+
+    --a-input-bg: #121214;
+    --a-essential-base: #ffffff;
+    --a-essential-subdued: #727272;
+    --a-essential-filled: #9a9aa6;
+    --a-essential-negative: #ed2c3f;
+    --a-essential-positive: #1ed760;
+
+    --a-text: #f4f4f6;
+    --a-muted: #9e9ea8;
+    --a-faint: #8c8c97;
+
+    --a-primary: #f4f4f6;
+    --a-primary-hi: #e1e1e6;
+    --a-on-primary: #111113;
+    --a-link: #c8c8d2;
+    --a-link-hover: #f4f4f6;
+
+    --a-bad: var(--a-essential-negative);
+    --a-good: var(--a-essential-positive);
+    --a-warn: #f0bf63;
+  }
+
+  .fc-auth :focus-visible {
+    outline: 2px solid var(--a-essential-base);
+    outline-offset: 2px;
+  }
+
+  .fc-auth .fc-auth-shell {
+    background-color: var(--a-card);
+    box-shadow:
+      0 1px 2px rgb(0 0 0 / 0.04),
+      0 12px 32px -12px rgb(0 0 0 / 0.08),
+      inset 0 0 0 1px var(--a-line);
+  }
+
+  .dark .fc-auth .fc-auth-shell {
+    box-shadow:
+      0 1px 2px rgb(0 0 0 / 0.4),
+      0 20px 44px -16px rgb(0 0 0 / 0.6),
+      inset 0 0 0 1px var(--a-line);
+  }
+
+  .fc-auth .a-input {
+    --a-box-shadow-color: var(--a-essential-subdued);
+    --a-focus-outline-color: var(--a-essential-base);
+    height: 46px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    background-color: var(--a-input-bg);
+    color: var(--a-text);
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: inset 0 0 0 1px var(--a-box-shadow-color);
+    outline: none;
+    caret-color: var(--a-essential-base);
+    transition: box-shadow 0.14s var(--a-ease);
+  }
+
+  .fc-auth .a-input::placeholder {
+    color: var(--a-muted);
+    opacity: 0.78;
+  }
+
+  .fc-auth .a-input:hover {
+    --a-box-shadow-color: var(--a-essential-base);
+  }
+
+  .fc-auth .a-input:user-invalid:where(:not([aria-invalid="false"])),
+  .fc-auth .a-input[aria-invalid="true"] {
+    --a-box-shadow-color: var(--a-essential-negative);
+    --a-focus-outline-color: var(--a-essential-negative);
+  }
+
+  .fc-auth .a-input:focus,
+  .fc-auth .a-input:focus-visible {
+    outline: none;
+    box-shadow: inset 0 0 0 2px var(--a-focus-outline-color);
+  }
+
+  .fc-auth .a-input:is(:autofill, :-webkit-autofill, :-moz-autofill) {
+    box-shadow:
+      inset 0 0 0 1px var(--a-box-shadow-color),
+      inset 0 0 0 1000px var(--a-input-bg);
+    background-color: var(--a-input-bg);
+    -webkit-text-fill-color: var(--a-text);
+    color: var(--a-text);
+    caret-color: var(--a-essential-base);
+    transition:
+      box-shadow 0.14s var(--a-ease),
+      background-color 99999s ease-out 0s;
+  }
+
+  .fc-auth
+    .a-input:is(:autofill, :-webkit-autofill, :-moz-autofill):is(
+      :focus,
+      :focus-visible
+    ) {
+    box-shadow:
+      inset 0 0 0 2px var(--a-focus-outline-color),
+      inset 0 0 0 1000px var(--a-input-bg);
+    background-color: var(--a-input-bg);
+    -webkit-text-fill-color: var(--a-text);
+    color: var(--a-text);
+  }
+
+  .fc-auth .a-otp-group {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+
+  @media (width >= 640px) {
+    .fc-auth .a-otp-group {
+      gap: 10px;
+    }
+  }
+
+  .fc-auth .a-otp-input {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: transparent;
+    caret-color: transparent;
+    font-size: max(1rem, 16px);
+    letter-spacing: 0;
+    outline: none;
+    cursor: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .fc-auth .a-otp-input:focus-visible {
+    outline: none;
+  }
+
+  .fc-auth .a-otp-input::selection {
+    background: transparent;
+    color: transparent;
+  }
+
+  .fc-auth .a-otp-input[readonly] {
+    cursor: default;
+  }
+
+  .fc-auth .a-otp-slot {
+    --a-box-shadow-color: var(--a-essential-subdued);
+    --a-focus-outline-color: var(--a-essential-base);
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 54px;
+    height: 54px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    background-color: var(--a-input-bg);
+    box-shadow: inset 0 0 0 1px var(--a-box-shadow-color);
+    color: var(--a-text);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    user-select: none;
+    pointer-events: none;
+    transition:
+      box-shadow 0.14s var(--a-ease),
+      opacity 0.14s var(--a-ease);
+  }
+
+  @media (width >= 640px) {
+    .fc-auth .a-otp-slot {
+      min-height: 58px;
+      height: 58px;
+    }
+  }
+
+  .fc-auth .a-otp-slot[data-filled="true"] {
+    --a-box-shadow-color: var(--a-essential-filled);
+  }
+
+  .fc-auth .a-otp-slot[data-hovered="true"] {
+    --a-box-shadow-color: var(--a-essential-base);
+  }
+
+  .fc-auth .a-otp-slot[data-invalid="true"] {
+    --a-box-shadow-color: var(--a-essential-negative);
+    --a-focus-outline-color: var(--a-essential-negative);
+  }
+
+  .fc-auth .a-otp-slot[data-active="true"],
+  .fc-auth .a-otp-slot[data-selected="true"] {
+    box-shadow: inset 0 0 0 2px var(--a-focus-outline-color);
+  }
+
+  .fc-auth .a-otp-slot[data-verifying="true"] {
+    opacity: 0.65;
+  }
+
+  .fc-auth .a-otp-slot[data-verified="true"] {
+    --a-box-shadow-color: var(--a-essential-positive);
+    --a-focus-outline-color: var(--a-essential-positive);
+    box-shadow: inset 0 0 0 2px var(--a-focus-outline-color);
+  }
+
+  .fc-auth .a-otp-caret {
+    width: 1.5px;
+    height: 24px;
+    border-radius: 999px;
+    background-color: var(--a-essential-base);
+    animation: a-otp-caret-blink 1.05s step-end infinite;
+  }
+
+  .fc-auth .a-otp-shake {
+    animation: a-otp-shake 0.36s var(--a-ease);
+  }
+
+  @keyframes a-otp-caret-blink {
+    0%,
+    49% {
+      opacity: 1;
+    }
+
+    50%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes a-otp-shake {
+    0%,
+    100% {
+      transform: translateX(0);
+    }
+
+    20% {
+      transform: translateX(-5px);
+    }
+
+    40% {
+      transform: translateX(5px);
+    }
+
+    60% {
+      transform: translateX(-3px);
+    }
+
+    80% {
+      transform: translateX(3px);
+    }
+  }
+
+  .fc-auth .a-checkbox {
+    --a-box-shadow-color: var(--a-essential-subdued);
+    width: 17px;
+    height: 17px;
+    border-radius: 5px;
+    appearance: none;
+    border: 1px solid transparent;
+    background-color: var(--a-input-bg);
+    box-shadow: inset 0 0 0 1px var(--a-box-shadow-color);
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition:
+      background-color 0.14s var(--a-ease),
+      box-shadow 0.14s var(--a-ease);
+  }
+
+  .fc-auth .a-checkbox:checked {
+    --a-box-shadow-color: var(--a-primary);
+    background-color: var(--a-primary);
+  }
+
+  .fc-auth .a-checkbox:checked::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 2px;
+    width: 5px;
+    height: 9px;
+    border: solid var(--a-on-primary);
+    border-width: 0 2px 2px 0;
+    transform: rotate(42deg);
+  }
+
+  .fc-auth .a-checkbox:focus-visible {
+    outline: 2px solid var(--a-essential-base);
+    outline-offset: 2px;
+  }
+
+  .fc-auth .a-checkbox:hover:not(:checked) {
+    --a-box-shadow-color: var(--a-essential-base);
+  }
+
+  .fc-auth .a-btn-primary {
+    height: 46px;
+    border-radius: 12px;
+    padding: 0 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--a-primary);
+    color: var(--a-on-primary);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background-color 0.16s var(--a-ease),
+      opacity 0.16s var(--a-ease);
+  }
+
+  .fc-auth .a-btn-primary:disabled {
+    opacity: 0.48;
+    cursor: not-allowed;
+  }
+
+  .fc-auth .a-btn-primary:hover:not(:disabled) {
+    background-color: var(--a-primary-hi);
+  }
+
+  .fc-auth .a-btn-secondary {
+    --a-box-shadow-color: var(--a-essential-subdued);
+    height: 38px;
+    border-radius: 9999px;
+    border: 1px solid transparent;
+    padding: 0 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background-color: transparent;
+    box-shadow: inset 0 0 0 1px var(--a-box-shadow-color);
+    color: var(--a-text);
+    font-size: 13px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    transition:
+      box-shadow 0.14s var(--a-ease),
+      opacity 0.14s var(--a-ease),
+      transform 0.12s var(--a-ease);
+  }
+
+  .fc-auth .a-btn-secondary:disabled {
+    opacity: 0.48;
+    cursor: not-allowed;
+  }
+
+  .fc-auth .a-btn-secondary:hover:not(:disabled) {
+    --a-box-shadow-color: var(--a-essential-base);
+  }
+
+  .fc-auth .a-btn-secondary:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  .fc-auth .a-btn-dots {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 18px;
+  }
+
+  .fc-auth .a-btn-dots span {
+    width: 6px;
+    height: 6px;
+    border-radius: 9999px;
+    background-color: currentColor;
+    animation: a-btn-dot-pulse 1s var(--a-ease) infinite;
+  }
+
+  .fc-auth .a-btn-dots span:nth-child(2) {
+    animation-delay: 0.14s;
+  }
+
+  .fc-auth .a-btn-dots span:nth-child(3) {
+    animation-delay: 0.28s;
+  }
+
+  @keyframes a-btn-dot-pulse {
+    0%,
+    80%,
+    100% {
+      opacity: 0.35;
+      transform: scale(0.8);
+    }
+
+    40% {
+      opacity: 1;
+      transform: scale(1.1);
+    }
+  }
+
+  .fc-auth .a-feedback {
+    border-radius: 14px;
+    background-color: var(--a-card-2);
+    box-shadow: inset 0 0 0 1px var(--a-line-2);
+    transition: opacity 0.16s var(--a-ease);
+  }
+
+  .fc-auth .a-feedback[data-kind="auth"] {
+    box-shadow:
+      inset 3px 0 0 var(--a-bad),
+      inset 0 0 0 1px var(--a-line-2);
+  }
+
+  .fc-auth .a-btn-ghost {
+    height: 36px;
+    border-radius: 10px;
+    padding: 0 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background-color: transparent;
+    color: var(--a-muted);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background-color 0.16s var(--a-ease),
+      color 0.16s var(--a-ease);
+  }
+
+  .fc-auth .a-btn-ghost:disabled {
+    opacity: 0.48;
+    cursor: not-allowed;
+  }
+
+  .fc-auth .a-btn-ghost:hover:not(:disabled) {
+    background-color: var(--a-hover);
+    color: var(--a-text);
+  }
+
+  @keyframes login-step-enter {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .fc-auth .login-step-enter {
+    animation: login-step-enter 0.16s ease both;
+  }
+
+  [data-motion="reduced"] .fc-auth .login-step-enter,
+  [data-motion="reduced"] .fc-auth .a-otp-caret,
+  [data-motion="reduced"] .fc-auth .a-otp-shake,
+  [data-motion="reduced"] .fc-auth .a-btn-dots span {
+    animation: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fc-auth .login-step-enter,
+    .fc-auth .a-otp-caret,
+    .fc-auth .a-otp-shake,
+    .fc-auth .a-btn-dots span {
+      animation: none;
+    }
+  }
+}
