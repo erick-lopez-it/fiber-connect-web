@@ -173,10 +173,6 @@ export function createEmptyWhatsAppFormats(): WhatsAppActiveFormats {
   return { "*": false, _: false, "~": false, "`": false };
 }
 
-/**
- * Devuelve los índices del par de marcadores que envuelve a la selección
- * (o al cursor) dentro de una misma línea, o null si no está formateada.
- */
 export function findEnclosingWhatsAppFormat(
   text: string,
   selectionStart: number,
@@ -303,14 +299,6 @@ function wrapTextWithMarker(
   };
 }
 
-/**
- * Aplica o quita el formato sobre la selección actual de forma exclusiva:
- * - Si el formato ya está activo, se quita (nunca se anida otro formato).
- * - Si había otro formato activo, se reemplaza por el nuevo.
- * - Sin texto seleccionado pero dentro de un texto formateado, cambia el
- *   formato de todo ese texto; fuera de él inserta un par vacío y deja el
- *   cursor en el medio (nunca agrega un texto de relleno).
- */
 export function toggleWhatsAppFormat(
   text: string,
   selectionStart: number,

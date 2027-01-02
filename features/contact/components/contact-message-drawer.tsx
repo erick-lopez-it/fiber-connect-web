@@ -74,8 +74,9 @@ function ContactMessageDetailBody({
               type="button"
               disabled={updating || message.status === st}
               onClick={() => onStatusChange(message.id, st)}
-              className={`t-btn-sm justify-start disabled:opacity-50 ${message.status === st ? "t-chip-active" : ""
-                }`}
+              className={`t-btn-sm justify-start disabled:opacity-50 ${
+                message.status === st ? "t-chip-active" : ""
+              }`}
             >
               <FiCheck className="size-3.5 shrink-0" />
               <span className="truncate">{CONTACT_STATUS_LABELS[st]}</span>
@@ -195,9 +196,9 @@ export function ContactMessageDrawer({
 }: ContactMessageDrawerProps) {
   const waHref = message
     ? buildWhatsAppUrl(
-      message.phone ?? null,
-      `Hola ${message.name}, te escribimos desde ${companyBrandName} en respuesta a tu consulta "${message.subject}".`,
-    )
+        message.phone ?? null,
+        `Hola ${message.name}, te escribimos desde ${companyBrandName} en respuesta a tu consulta "${message.subject}".`,
+      )
     : "";
 
   return (
