@@ -1,0 +1,17 @@
+export const WHATSAPP_NUMBER = (
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? ""
+).trim();
+
+export const API_REQUEST_TIMEOUT = 10000;
+export const CACHE_DURATION = 30000;
+
+export const LOW_STOCK_THRESHOLD = 10;
+export const CRITICAL_STOCK_THRESHOLD = 5;
+export const MEDIUM_STOCK_THRESHOLD = 30;
+
+export const STOCK_ERROR_DURATION = 3000;
+export const ADDED_TO_CART_FEEDBACK_DURATION = 2000;
+export const CONTACT_SUCCESS_DURATION = 5000;
+export const WHATSAPP_FLOAT_DELAY = 3000;
+export const WHATSAPP_FLOAT_HIDE_DELAY = 6000;
+export const LOGIN_RESEND_COOLDOWN_INTERVAL = 1000;
