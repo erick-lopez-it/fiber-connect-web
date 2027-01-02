@@ -109,7 +109,7 @@ export function ReportsFunnelHeatmap({
             </span>
             <div className="min-w-0">
               <h2 className="text-[15px] font-semibold leading-tight text-(--t-text) truncate">
-                Embudo de órdenes
+                Flujo de órdenes
               </h2>
               <p className="text-[12px] text-(--t-muted) mt-0.5 truncate">
                 De orden ingresada a cobro confirmado
